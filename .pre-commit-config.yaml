@@ -70,11 +70,11 @@ repos:
           - bleak
           - bleak_retry_connector
   - repo: https://github.com/pre-commit/mirrors-mypy
-    rev: v2.4.1
+    rev: v2.5.0
     hooks:
       - id: mypy
   - repo: https://github.com/DanielNoord/pydocstringformatter
-    rev: v1.0.0
+    rev: v1.0.1
     hooks:
       - id: pydocstringformatter
   - repo: https://github.com/cdce8p/python-typing-update
@@ -98,6 +98,6 @@ repos:
     hooks:
       - id: luacheck
   - repo: https://github.com/JohnnyMorganz/StyLua
-    rev: v2.6.0
+    rev: v2.7.0
     hooks:
       - id: stylua-github
